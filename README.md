@@ -28,16 +28,6 @@ Open:
 http://localhost:8080
 ```
 
-## Example Links
-
-```text
-https://youtu.be/dQw4w9WgXcQ
-```
-
-```text
-https://www.youtube.com/watch?v=dQw4w9WgXcQ
-```
-
 ## Project Structure
 
 ```text
